@@ -1,0 +1,186 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dot Bookstore</title>
+  <meta name="description" content="Discover your next favorite book at Dot Bookstore.">
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      color: #333;
+      background: #f8f7f4;
+    }
+
+    header {
+      background: #263238;
+      color: white;
+      padding: 20px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    header h1 {
+      margin: 0;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 18px;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 75px 20px;
+      background: #e9e2d5;
+    }
+
+    .hero h2 {
+      font-size: 38px;
+      margin-bottom: 12px;
+    }
+
+    .hero p {
+      font-size: 18px;
+    }
+
+    .section {
+      padding: 45px 8%;
+    }
+
+    .books {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+    }
+
+    .book {
+      background: white;
+      padding: 20px;
+      border-radius: 8px;
+      text-align: center;
+    }
+
+    .book-cover {
+      background: #d8c7a8;
+      height: 150px;
+      display: grid;
+      place-items: center;
+      font-size: 22px;
+      color: #263238;
+    }
+
+    button {
+      background: #263238;
+      color: white;
+      border: none;
+      padding: 12px 20px;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+
+    input {
+      padding: 12px;
+      width: min(300px, 100%);
+      margin: 8px;
+    }
+
+    footer {
+      background: #263238;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    @media (max-width: 600px) {
+      header {
+        gap: 15px;
+      }
+
+      nav a {
+        margin: 0 8px 0 0;
+      }
+
+      .hero h2 {
+        font-size: 28px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Dot Bookstore</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#catalogue">Books</a>
+      <a href="#notify">Notify Me</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h2>Find Your Next Favorite Book</h2>
+      <p>Explore stories, knowledge, and inspiration at Dot Bookstore.</p>
+      <a href="#catalogue">
+        <button>Explore Books</button>
+      </a>
+    </section>
+
+    <section class="section" id="about">
+      <h2>About Us</h2>
+      <p>
+        Dot Bookstore is a place for readers who love discovering
+        new ideas, stories, and perspectives.
+      </p>
+    </section>
+
+    <section class="section" id="catalogue">
+      <h2>Our Books</h2>
+      <div class="books">
+        <article class="book">
+          <div class="book-cover">Book 01</div>
+          <h3>Learning Web Development</h3>
+          <p>Explore the world of web technologies.</p>
+        </article>
+
+        <article class="book">
+          <div class="book-cover">Book 02</div>
+          <h3>Creative Thinking</h3>
+          <p>Discover new ways to solve problems.</p>
+        </article>
+
+        <article class="book">
+          <div class="book-cover">Book 03</div>
+          <h3>The Art of Reading</h3>
+          <p>Build a lifelong reading habit.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="notify">
+      <h2>Notify Me</h2>
+      <p>Want to know when new books arrive? Leave your email.</p>
+      <form>
+        <label for="email">Email address:</label>
+        <input type="email" id="email" placeholder="Enter your email">
+        <button type="submit">Notify Me</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Dot Bookstore. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
