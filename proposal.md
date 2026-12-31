@@ -4,7 +4,13 @@
 
 ## 1. Today’s site: what it has, and 3 problems from the audit
 
-The current Dot Bookstore site is a small, responsive HTML page with About, Books and Notify Me sections. The Mobile Lighthouse audit returned 100 in all four categories, so it did not report an automated failure in Performance, Accessibility, Best Practices or SEO. It did identify two long main-thread tasks in the Performance diagnostics. In addition, Lighthouse lists manual accessibility checks and a manual structured-data check, so the automated scores should not be treated as a complete human accessibility or SEO review.
+The current Dot Bookstore website is a small, responsive HTML page with About, Books and Notify Me sections. The Mobile Lighthouse audit returned 100 in all four categories, with no automated audit failures. However, three areas still need attention:
+
+1. **Performance diagnostics:** Lighthouse identified two long main-thread tasks. These could affect responsiveness as more catalogue features and JavaScript are added. The team should keep scripts lightweight and defer non-critical work.
+2. **Accessibility verification:** Although the automated score is 100, Lighthouse lists 10 manual checks. Keyboard navigation, focus visibility, screen-reader support and real user interactions should be tested manually.
+3. **SEO validation:** Lighthouse lists a manual structured-data validation check. The team should verify structured data and review search-result information before adding individual book pages.
+
+These are follow-up checks and improvement opportunities, not confirmed automated failures.
 
 ## 2. Lighthouse audit
 
